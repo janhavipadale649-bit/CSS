@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Array Elements</title>
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+</head>
+<body>
+    <h2>Array Elements</h2>
+
+    <py-script>
+        numbers = [10, 20, 30, 40]
+
+        for n in numbers:
+            print(n)
+    </py-script>
+</body>
+</html>
